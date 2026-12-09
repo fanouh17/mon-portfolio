@@ -56,8 +56,8 @@ main img{
 }
 @media (max-width: 480px){
     .photo {
-        width: 100px;
-        height: 100px;
+        width: 200px;
+        height: 200px;
     }
     h1 { font-size: 1.8rem;}
 }
